@@ -2,7 +2,7 @@ class Solution:
     def minimumAverageDifference(self, nums: list[int]) -> int:
         n = len(nums)
         totalsum = sum(nums)
-        minavgdiff = 99999
+        minavgdiff = float('inf')
         idx = 0
         smtillnow = 0
         for i in range(n):
@@ -17,6 +17,8 @@ class Solution:
                 
         return idx
              
+
+
 
               
 
