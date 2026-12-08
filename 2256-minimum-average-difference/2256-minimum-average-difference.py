@@ -12,8 +12,11 @@ class Solution:
             diff = abs(leftdiff-rightdiff)
 
             if diff < minavgdiff:
+                if diff == 0:
+                    return i
                 minavgdiff = diff
                 idx = i
+
                 
         return idx
              
